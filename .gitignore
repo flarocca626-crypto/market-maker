@@ -32,6 +32,7 @@ positions_state.json
 trading_engine.log
 
 sol_bot/.env
+sol_bot/.venv/
 sol_bot/data/
 __pycache__/
 *.pyc
