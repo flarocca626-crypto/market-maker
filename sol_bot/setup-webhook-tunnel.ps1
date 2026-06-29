@@ -1,0 +1,21 @@
+$ErrorActionPreference = "Stop"
+
+$Port = if ($env:WEBHOOK_PORT) { $env:WEBHOOK_PORT } else { "8787" }
+
+Write-Host "Helius webhook tunnel setup"
+Write-Host ""
+Write-Host "1. Install cloudflared if needed: winget install Cloudflare.cloudflared"
+Write-Host "2. Start the bot first (start-bots.ps1 exposes port $Port)"
+Write-Host "3. Run this tunnel in a separate terminal:"
+Write-Host ""
+Write-Host "   cloudflared tunnel --url http://localhost:$Port"
+Write-Host ""
+Write-Host "4. Copy the https://....trycloudflare.com URL into C:\secrets\sol_bot.env:"
+Write-Host ""
+Write-Host "   WEBHOOK_PUBLIC_URL=https://YOUR-TUNNEL.trycloudflare.com"
+Write-Host "   WEBHOOK_AUTH_TOKEN=your-long-random-secret"
+Write-Host "   HELIUS_FLOW_MODE=both"
+Write-Host ""
+Write-Host "5. Restart the bot. It will auto-register the Helius webhook."
+Write-Host ""
+Write-Host "Note: Without WEBHOOK_PUBLIC_URL, the bot uses Helius websocket (already active)."

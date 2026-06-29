@@ -27,3 +27,11 @@ var/
 .envrc
 secrets/
 .env
+cdp_api_key.json
+positions_state.json
+trading_engine.log
+
+sol_bot/.env
+sol_bot/data/
+__pycache__/
+*.pyc

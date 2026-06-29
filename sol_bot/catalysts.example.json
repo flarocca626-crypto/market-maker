@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "symbol": "HYPE",
+      "bias": "long",
+      "note": "Wrapped HYPE bridge flow / Hyperliquid narrative",
+      "expires": null
+    },
+    {
+      "symbol": "JUP",
+      "bias": "long",
+      "note": "Jupiter product / volume catalyst",
+      "expires": null
+    },
+    {
+      "symbol": "PUMP",
+      "bias": "long",
+      "note": "Pump.fun ecosystem momentum",
+      "expires": null
+    }
+  ],
+  "risk_off_symbols": [],
+  "fomo_keywords": [
+    "partnership",
+    "mainnet",
+    "record inflow",
+    "all-time high"
+  ],
+  "risk_off_keywords": [
+    "hack",
+    "exploit",
+    "sec",
+    "lawsuit",
+    "ban"
+  ],
+  "_comment": "Copy to BOT_DATA_DIR/catalysts.json (e.g. C:\\secrets\\sol_bot_data\\catalysts.json). Set bias short or add to risk_off_symbols to block/exit."
+}
