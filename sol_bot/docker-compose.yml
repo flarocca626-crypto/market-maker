@@ -1,0 +1,14 @@
+services:
+  trading-bot:
+    build: .
+    image: solana-stealth-bot
+    container_name: trading-bot
+    restart: unless-stopped
+    env_file:
+      - ${SECRETS_FILE:-./sol_bot.env}
+    environment:
+      BOT_DATA_DIR: /app/data
+    ports:
+      - "${WEBHOOK_PORT:-8787}:8787"
+    volumes:
+      - ${DATA_DIR:-./data}:/app/data
